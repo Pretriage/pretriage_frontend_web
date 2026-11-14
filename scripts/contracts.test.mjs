@@ -131,6 +131,7 @@ test("recepción exige nacimiento anterior a hoy y admite hasta 120 años", () =
       if (specifier === "zod") return { z };
       if (specifier === "@/lib/argentina-date") return argentinaDate;
       if (specifier === "./date-format") return receptionDate;
+      if (specifier === "@/lib/embarazo") return "no aplica";
       throw new Error(`Unexpected module: ${specifier}`);
     },
   });
