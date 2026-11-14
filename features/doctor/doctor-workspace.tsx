@@ -627,10 +627,10 @@ export function DoctorWorkspace({
         <header className="page-heading">
           <p className="eyebrow">{selected ? "Revisión antes del llamado" : inAttention ? "Atención en curso" : "Paciente llamado"}</p>
           <h1>{patientName(current)}</h1>
-          <p>Código {current.codigoLlamado ?? "no disponible"} · Sala {current.nombreSala ?? session.salaId} · {stateLabel(current.estadoConsulta)}</p>
+          <p>Sala {current.nombreSala ?? session.salaId} · {stateLabel(current.estadoConsulta)}</p>
         </header>
         <section className="panel call-panel">
-          <div className="call-visual"><span>Estado</span><strong>{stateLabel(current.estadoConsulta)}</strong><small>Código: {current.codigoLlamado ?? 'No disponible' }</small></div>
+          <div className="call-visual"><span>Estado</span><strong>{stateLabel(current.estadoConsulta)}</strong></div>
           {pretriageAvailable && pretriage.isPending ? (
             <div className="loading-card" role="status">Cargando resumen de pretriage…</div>
           ) : pretriageAvailable && pretriageData ? (

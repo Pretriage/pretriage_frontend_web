@@ -4627,9 +4627,6 @@
             "type": "integer",
             "format": "int64"
           },
-          "codigoLlamado": {
-            "type": "string"
-          },
           "estado": {
             "type": "string",
             "enum": [
@@ -4837,9 +4834,6 @@
             "type": "string"
           },
           "especialidadNombre": {
-            "type": "string"
-          },
-          "codigoLlamado": {
             "type": "string"
           },
           "estado": {
@@ -5485,9 +5479,6 @@
           "consultaId": {
             "type": "integer",
             "format": "int64"
-          },
-          "codigoLlamado": {
-            "type": "string"
           },
           "pacienteId": {
             "type": "integer",

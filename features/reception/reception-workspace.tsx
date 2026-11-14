@@ -305,7 +305,7 @@ export function ReceptionWorkspace({ userName, hospitalId, hospitalName, roles, 
     if (!open.id) return;
     setAdmission({
       id: open.id, consultaId: open.consultaId, pacienteId: open.pacienteId,
-      codigoLlamado: open.codigoLlamado, estado: open.estado,
+      estado: open.estado,
       prioridad: open.prioridad, estimacion: open.estimacion,
       patientName: [open.pacienteNombre, open.pacienteApellido].filter(Boolean).join(" "),
       coverage: open.coberturaConfirmada ? open.cobertura ?? null : undefined,
@@ -700,9 +700,8 @@ export function ReceptionWorkspace({ userName, hospitalId, hospitalName, roles, 
         <div className="success-icon" aria-hidden="true">✓</div>
         <p className="eyebrow">Admisión confirmada</p>
         <h1>El paciente ingresó a la cola</h1>
-        <p>Entregale su código anónimo de llamado y orientalo hacia la sala de espera.</p>
+        <p>Orientalo hacia la sala de espera.</p>
         <div className="confirmation-grid">
-          <div className="call-code"><span>Código de llamado</span><strong>{result?.codigoLlamado ?? "—"}</strong></div>
           <div className="priority-result"><span>Prioridad asignada</span><strong>{priorityLabel(result?.prioridad)}</strong></div>
           <div><span>Horario estimado</span><strong>{formatEstimate(
             result?.estimacion?.fechaHoraAtencionEstimadaDesde,

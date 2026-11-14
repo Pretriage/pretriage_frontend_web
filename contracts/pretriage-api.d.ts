@@ -1755,7 +1755,6 @@ export interface components {
             consultaId?: number;
             /** Format: int64 */
             pacienteId?: number;
-            codigoLlamado?: string;
             /** @enum {string} */
             estado?: "INICIADA" | "FORMULARIO_COMPLETO" | "FINALIZADA" | "CANCELADA";
             /** @enum {string} */
@@ -1823,7 +1822,6 @@ export interface components {
             hospitalNombre?: string;
             especialidadCodigo?: string;
             especialidadNombre?: string;
-            codigoLlamado?: string;
             /** @enum {string} */
             estado?: "INICIADA" | "FORMULARIO_COMPLETO" | "FINALIZADA" | "CANCELADA";
             /** @enum {string} */
@@ -2031,7 +2029,6 @@ export interface components {
         ConsultaLlamadaDTO: {
             /** Format: int64 */
             consultaId?: number;
-            codigoLlamado?: string;
             /** Format: int64 */
             pacienteId?: number;
             nombrePaciente?: string;

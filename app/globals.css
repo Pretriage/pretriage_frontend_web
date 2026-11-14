@@ -1450,12 +1450,6 @@ span.required-mark {
   font-size: .92rem;
 }
 
-.call-code strong {
-  color: var(--green);
-  font-size: 1.8rem;
-  letter-spacing: .04em;
-}
-
 .priority-result strong {
   color: var(--red);
 }

@@ -20,7 +20,7 @@ El backend ya permite:
 - Marcar presente o ausente.
 - Finalizar una consulta.
 
-El DTO de llamado sólo contiene IDs, código anónimo, sala y estado. No contiene
+El DTO de llamado sólo contiene IDs, sala y estado. No contiene
 prioridad, espera, identidad autorizada ni resumen clínico.
 
 ## Contratos requeridos
@@ -67,7 +67,6 @@ FilaColaMedicaDTO
 - consultaId
 - posicion
 - prioridad
-- codigoLlamado
 - pacienteNombre
 - pacienteApellido
 - tiempoEsperaMinutos
@@ -88,7 +87,6 @@ GET /api/medico/sesiones/{sesionId}/consultas/{consultaId}
 ConsultaMedicaDetalleDTO
 - consultaId
 - paciente: PacienteClinicoDTO
-- codigoLlamado
 - hospital
 - especialidad
 - sala
