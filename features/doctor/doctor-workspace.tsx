@@ -596,7 +596,7 @@ export function DoctorWorkspace({
           open={reportingDiscrepancy && !discrepancy.data?.registrada}
           title="Marcar declaración falsa"
           description="¿Estás seguro? Marcá esta opción solo si considerás que el paciente declaró síntomas falsos de forma intencional. Esta acción aplicará una penalización al paciente."
-          confirmLabel="Sí, marcar"
+          confirmLabel="Confirmar"
           pendingLabel="Registrando discrepancia…"
           pending={reportDiscrepancy.isPending}
           error={reportDiscrepancy.error}

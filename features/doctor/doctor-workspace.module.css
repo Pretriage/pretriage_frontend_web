@@ -11,8 +11,6 @@
   max-width: 100%;
   white-space: normal;
   overflow-wrap: anywhere;
-  text-decoration: underline;
-  text-underline-offset: 2px;
 }
 
 .discrepancyAction:focus-visible {
@@ -22,7 +20,6 @@
 
 .discrepancyAction:disabled {
   color: #53636d;
-  text-decoration: none;
 }
 
 @media (max-width: 600px) {
